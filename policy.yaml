@@ -1,0 +1,28 @@
+# Agent Gateway Policy Configuration
+# Deny-by-default: anything not explicitly listed here is denied.
+
+version: "1.0"
+
+agents:
+  order-update-agent:
+    owner: "alice@cyberi3secure.com"
+    description: "Looks up customer orders and emails status updates"
+    tools:
+      read_customer: {}
+      send_email:
+        allowed_recipient_domains:
+          - "cyberi3secure.com"
+          - "example-customer.com"
+        max_calls_per_task: 3
+      update_customer:
+        require_approval: true
+
+  reporting-agent:
+    owner: "bob@cyberi3secure.com"
+    description: "Produces internal customer reports"
+    tools:
+      read_customer: {}
+      export_customers:
+        require_approval: true
+        allowed_destination_prefix: "internal-reports/"
+        max_calls_per_task: 1
