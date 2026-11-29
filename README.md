@@ -14,6 +14,11 @@ Modern AI agents often execute with broad, static credentials and unchecked tool
 2. **Tool Scoping & Human-in-the-Loop (HITL):** Agents are only granted visibility into their authorized tools. Sensitive actions (such as customer database exports or updates) automatically pause for human authorization.
 3. **AI-Assisted Policy Advisor (Least Privilege):** Historical audit logs are analyzed to identify dormant permissions, abnormal blocked attempts, and loose limits, producing a proposed least-privilege policy for human review.
 
+<img width="307" height="792" alt="image" src="https://github.com/user-attachments/assets/1e1695e8-d336-4298-976e-3521c981de67" />
+<img width="1096" height="972" alt="image" src="https://github.com/user-attachments/assets/f01d92d7-1b48-4dc1-9bb4-1bbd328e7f56" />
+
+
+
 ---
 
 ## 2. Architecture Diagram
